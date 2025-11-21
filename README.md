@@ -13,7 +13,7 @@ In the project directory, you can run:
 ### `npm run dev`
 
 Runs the app in the development mode.<br>
-Open [http://localhost:5173](http://localhost:5173) to view it in the browser.
+Open [http://localhost:5173](http://localhost:5000) to view it in the browser.
 
 ### `npm run build`
 
@@ -26,3 +26,7 @@ Your app is ready to be deployed!
 ## Deployment
 
 Learn more about deploying your application with the [documentations](https://vite.dev/guide/static-deploy.html)
+
+## About
+
+This simple website allows you to run a JSON quiz file. The example you can find in public directory.
